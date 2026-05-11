@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Özgeçmiş | Bilgisayar Mühendisliği Öğrencisi</title>
+    <!-- Google Fonts: Modern bir görünüm için -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        /* TEMEL AYARLAR */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* ÜST KISIM (HEADER) */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #3498db;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        /* BÖLÜM BAŞLIKLARI */
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+            margin: 30px 0 15px 0;
+            font-size: 1.5rem;
+            background: #ecf0f1;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        /* LİSTELER VE İÇERİK */
+        ul {
+            list-style: none;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #555;
+            width: 150px;
+        }
+
+        /* YETENEK BARLARI (BASİT) */
+        .skill-item {
+            margin-bottom: 15px;
+        }
+
+        .skill-name {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 400;
+            font-size: 1.1rem;
+        }
+
+        /* PROJE KARTI */
+        .project-box {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            border: 1px solid #eee;
+        }
+
+        /* İLETİŞİM */
+        .contact-links a {
+            color: #3498db;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+
+        .contact-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* MOBİL UYUMLULUK */
+        @media (max-width: 600px) {
+            .container {
+                width: 95%;
+                padding: 20px;
+            }
+            .info-row {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- HEADER -->
+        <header>
+            <h1>Berat Tolunay Cantürk</h1>
+            <p>Bilgisayar Mühendisliği Öğrencisi | Basketbolcu</p>
+        </header>
+
+        <!-- HAKKIMDA -->
+        <section>
+            <h2>Hakkımda</h2>
+            <p>Denizli'de ikamet ediyorum. <strong>Karabük Üniversitesi</strong> Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. Yazılım geliştirmeye ve internet teknolojilerine büyük ilgi duyuyorum.</p>
+            <p style="margin-top:10px;">Aynı zamanda üniversite basketbol takımında oynuyorum. Sporun getirdiği disiplini mühendislik çalışmalarıma yansıtmayı hedefliyorum.</p>
+            <p style="margin-top:10px;">Boş zamanlarımda <strong>motosiklet kullanmaktan</strong> ve doğada <strong>kamp yapmaktan</strong> büyük keyif alıyorum.</p>
+        </section>
+
+        <!-- KİŞİSEL BİLGİLER -->
+        <section>
+            <h2>Kişisel Bilgiler</h2>
+            <div class="info-row">
+                <span class="label">Konum:</span>
+                <span>Denizli, Türkiye</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Eğitim:</span>
+                <span>Karabük Üniversitesi (2. Sınıf)</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Diller:</span>
+                <span>Türkçe (Anadil), İngilizce (İleri Seviye)</span>
+            </div>
+            <div class="info-row">
+                <span class="label">Spor & Hobi:</span>
+                <span>Basketbol, Motosiklet, Kamp</span>
+            </div>
+        </section>
+
+        <!-- YETENEKLER -->
+        <section>
+            <h2>Yetenekler</h2>
+            
+            <div class="skill-item">
+                <span class="skill-name">Java: <strong>Orta-Az</strong></span>
+            </div>
+
+            <div class="skill-item">
+                <span class="skill-name">C Dili: <strong>Az</strong></span>
+            </div>
+
+            <div class="skill-item">
+                <span class="skill-name">HTML & CSS: <strong>Orta-Az</strong></span>
+            </div>
+        </section>
+
+        <!-- PROJELER -->
+        <section>
+            <h2>Projeler</h2>
+            <div class="project-box">
+                <h3>E-Alışveriş Sitesi Tasarımı</h3>
+                <p>İnternet Tabanlı Programlama dersi için geliştirilen, temel web teknolojilerini içeren alışveriş sitesi projesi.</p>
+            </div>
+        </section>
+
+        <!-- İLETİŞİM -->
+        <section>
+            <h2>İletişim</h2>
+            <p>Benimle aşağıdaki kanallardan iletişime geçebilirsiniz:</p>
+            <div class="contact-links" style="margin-top:15px;">
+                <a href="mailto:bertolcan@gmail.com">📧 bertolcan@gmail.com</a>
+                <a href="https://www.linkedin.com/in/berat-tolunay-cantürk-684285386" target="_blank">🔗 LinkedIn</a>
+                <a href="https://github.com/tolunaycanturk" target="_blank">💻 GitHub</a>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>
